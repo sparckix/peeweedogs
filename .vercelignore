@@ -1,0 +1,6 @@
+.env.local
+.vercel-token
+node_modules
+.next
+.git
+scripts

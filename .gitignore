@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.env*
+!.env.example
+.vercel
+.vercel-token
+*.log
+.DS_Store
+.env*.local
